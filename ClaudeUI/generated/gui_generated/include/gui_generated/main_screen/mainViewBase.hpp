@@ -29,6 +29,7 @@ protected:
     touchgfx::Box backgroundBox;
     channelControls channel1Controls;
     channelControls channel2Controls;
+    touchgfx::Box dividerBox;
 
 private:
 

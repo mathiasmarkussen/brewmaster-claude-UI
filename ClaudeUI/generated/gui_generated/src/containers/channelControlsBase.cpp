@@ -6,10 +6,11 @@
 #include <touchgfx/Color.hpp>
 #include <texts/TextKeysAndLanguages.hpp>
 
-channelControlsBase::channelControlsBase()
+channelControlsBase::channelControlsBase() :
+    buttonCallback(this, &channelControlsBase::buttonCallbackHandler)
 {
-    setWidth(400);
-    setHeight(479);
+    setWidth(399);
+    setHeight(480);
     setPointCircle.setXY(24, 72);
     setPointCircle.setProgressIndicatorPosition(0, 0, 352, 352);
     setPointCircle.setRange(20, 100);
@@ -48,6 +49,7 @@ channelControlsBase::channelControlsBase()
 
     powerToggle.setXY(287, 16);
     powerToggle.setBitmaps(touchgfx::Bitmap(BITMAP_PILL_ON_AMBER_ID), touchgfx::Bitmap(BITMAP_PILL_OFF_ID));
+    powerToggle.setAction(buttonCallback);
     add(powerToggle);
 
     stepDownBtn.setXY(120, 360);
@@ -149,4 +151,15 @@ channelControlsBase::~channelControlsBase()
 void channelControlsBase::initialize()
 {
     knob.initialize();
+}
+
+void channelControlsBase::buttonCallbackHandler(const touchgfx::AbstractButton& src)
+{
+    if (&src == &powerToggle)
+    {
+        //togglePower
+        //When powerToggle clicked call virtual function
+        //Call togglePower
+        togglePower();
+    }
 }

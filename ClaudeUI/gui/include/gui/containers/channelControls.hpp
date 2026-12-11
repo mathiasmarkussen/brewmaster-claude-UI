@@ -15,6 +15,7 @@ public:
 
     virtual void setColors(uint8_t channel);
     virtual void setSetpoint(float setpoint);
+    virtual void togglePower() override;
 protected:
 };
 

@@ -19,37 +19,39 @@
           {
             "Type": "CustomContainerInstance",
             "Name": "channel1Controls",
-            "Width": 400,
-            "Height": 479,
+            "Width": 399,
+            "Height": 480,
             "CustomContainerDefinitionName": "channelControls"
           },
           {
             "Type": "CustomContainerInstance",
             "Name": "channel2Controls",
-            "X": 400,
-            "Width": 400,
-            "Height": 479,
+            "X": 401,
+            "Width": 399,
+            "Height": 480,
             "CustomContainerDefinitionName": "channelControls"
-          }
-        ],
-        "Interactions": [
+          },
           {
-            "InteractionName": "Interaction1",
-            "Trigger": {
-              "Type": "TriggerNone"
-            },
-            "Action": {
-              "Type": "ActionNone"
+            "Type": "Box",
+            "Name": "dividerBox",
+            "X": 399,
+            "Width": 2,
+            "Height": 480,
+            "Color": {
+              "Red": 13,
+              "Green": 11,
+              "Blue": 8
             }
           }
-        ]
+        ],
+        "Interactions": []
       }
     ],
     "CustomContainerDefinitions": [
       {
         "Name": "channelControls",
-        "Width": 400,
-        "Height": 479,
+        "Width": 399,
+        "Height": 480,
         "Components": [
           {
             "Type": "CircleProgress",
@@ -358,7 +360,19 @@
             "Draggable": true
           }
         ],
-        "Interactions": []
+        "Interactions": [
+          {
+            "InteractionName": "togglePower",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "powerToggle"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "togglePower"
+            }
+          }
+        ]
       },
       {
         "Name": "slideKnob",

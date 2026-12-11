@@ -20,8 +20,12 @@ mainViewBase::mainViewBase()
     channel1Controls.setXY(0, 0);
     add(channel1Controls);
 
-    channel2Controls.setXY(400, 0);
+    channel2Controls.setXY(401, 0);
     add(channel2Controls);
+
+    dividerBox.setPosition(399, 0, 2, 480);
+    dividerBox.setColor(touchgfx::Color::getColorFromRGB(13, 11, 8));
+    add(dividerBox);
 }
 
 mainViewBase::~mainViewBase()

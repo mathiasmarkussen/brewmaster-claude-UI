@@ -24,6 +24,14 @@ public:
     virtual ~channelControlsBase();
     virtual void initialize();
 
+    /*
+     * Virtual Action Handlers
+     */
+    virtual void togglePower()
+    {
+        // Override and implement this function in channelControls
+    }
+
 protected:
     FrontendApplication& application() {
         return *static_cast<FrontendApplication*>(touchgfx::Application::getInstance());
@@ -61,6 +69,16 @@ protected:
     touchgfx::Unicode::UnicodeChar setPointTextBuffer[SETPOINTTEXT_SIZE];
 
 private:
+
+    /*
+     * Callback Declarations
+     */
+    touchgfx::Callback<channelControlsBase, const touchgfx::AbstractButton&> buttonCallback;
+
+    /*
+     * Callback Handler Declarations
+     */
+    void buttonCallbackHandler(const touchgfx::AbstractButton& src);
 
 };
 

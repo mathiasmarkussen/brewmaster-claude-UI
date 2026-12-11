@@ -22,6 +22,7 @@ void channelControls::setColors(uint8_t channel)
         setPointColor = touchgfx::Color::getColorFromRGB(75, 94, 39);
 
         badgeOn.setBitmap(touchgfx::Bitmap(BITMAP_BADGE_CH2_ID));
+        badgeOff.setBitmap(touchgfx::Bitmap(BITMAP_BADGE_CH2_OFF_ID));
         powerToggle.setBitmaps(touchgfx::Bitmap(BITMAP_PILL_ON_GREEN_ID), touchgfx::Bitmap(BITMAP_PILL_OFF_ID));
 
         statusText.setColor(mainColor);
@@ -56,4 +57,18 @@ void channelControls::setSetpoint(float setpoint)
     Unicode::snprintfFloat(setPointTextBuffer, SETPOINTTEXT_SIZE, "%.1f", setpoint);
     setPointText.invalidate();
 
+}
+
+void channelControls::togglePower()
+{
+    if (powerToggle.getState() == true)
+    {
+        badgeOn.setVisible(false);
+        invalidate();
+    }
+    else
+    {
+        badgeOn.setVisible(true);
+        invalidate();
+    }
 }

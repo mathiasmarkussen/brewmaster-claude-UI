@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.27.0">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group1" />
+    <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_QD84" Alignment="Center" TypographyId="detailLine">
+        <Translation Language="GB">&lt;value&gt; · &lt;value&gt;% output</Translation>
+      </Text>
+      <Text Id="ch1outputPct" Alignment="Left" TypographyId="status">
+        <Translation Language="GB">10</Translation>
+      </Text>
+      <Text Id="ch1Status" Alignment="Left" TypographyId="status">
+        <Translation Language="GB">Holding</Translation>
+      </Text>
+      <Text Id="__SingleUse_I69Z" Alignment="Center" TypographyId="detailLine">
+        <Translation Language="GB">&lt;value&gt; · &lt;value&gt;% output</Translation>
+      </Text>
+      <Text Id="__SingleUse_8VEG" Alignment="Center" TypographyId="stepButtons">
+        <Translation Language="GB">-0.1</Translation>
+      </Text>
+      <Text Id="__SingleUse_6A16" Alignment="Center" TypographyId="measTemp">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_RYXS" Alignment="Left" TypographyId="setPoint">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_UVZ7" Alignment="Left" TypographyId="scaleLabels">
+        <Translation Language="GB">60°C</Translation>
+      </Text>
+      <Text Id="__SingleUse_ECUD" Alignment="Left" TypographyId="scaleLabels">
+        <Translation Language="GB">100°C</Translation>
+      </Text>
+      <Text Id="__SingleUse_5Q35" Alignment="Left" TypographyId="scaleLabels">
+        <Translation Language="GB">20°C</Translation>
+      </Text>
+      <Text Id="badge2" Alignment="Left" TypographyId="badgeNumber">
+        <Translation Language="GB">2</Translation>
+      </Text>
+      <Text Id="badge1" Alignment="Left" TypographyId="badgeNumber">
+        <Translation Language="GB">1</Translation>
+      </Text>
+      <Text Id="pillOn" Alignment="Center" TypographyId="pill">
+        <Translation Language="GB">ON</Translation>
+      </Text>
+      <Text Id="__SingleUse_6ZMM" Alignment="Center" TypographyId="stepButtons">
+        <Translation Language="GB">+0.1</Translation>
+      </Text>
+      <Text Id="__SingleUse_1O24" Alignment="Center" TypographyId="stepButtons">
+        <Translation Language="GB">+0.1</Translation>
+      </Text>
+      <Text Id="__SingleUse_CP9D" Alignment="Center" TypographyId="stepButtons">
+        <Translation Language="GB">-0.1</Translation>
+      </Text>
+      <Text Id="__SingleUse_TFEV" Alignment="Left" TypographyId="scaleLabels">
+        <Translation Language="GB">20°C</Translation>
+      </Text>
+      <Text Id="__SingleUse_2UVN" Alignment="Left" TypographyId="scaleLabels">
+        <Translation Language="GB">100°C</Translation>
+      </Text>
+      <Text Id="__SingleUse_Y1GX" Alignment="Left" TypographyId="scaleLabels">
+        <Translation Language="GB">60°C</Translation>
+      </Text>
+      <Text Id="setPointCh1" Alignment="Left" TypographyId="setPoint">
+        <Translation Language="GB">56.3</Translation>
+      </Text>
+      <Text Id="__SingleUse_1IEM" Alignment="Left" TypographyId="setPoint">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="tempCh1" Alignment="Left" TypographyId="measTemp">
+        <Translation Language="GB">56.3</Translation>
+      </Text>
+      <Text Id="__SingleUse_ZMQO" Alignment="Center" TypographyId="measTemp">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="set" Alignment="Left" TypographyId="set">
+        <Translation Language="GB">SET</Translation>
+      </Text>
+      <Text Id="pillOff" Alignment="Left" TypographyId="pill">
+        <Translation Language="GB">OFF</Translation>
+      </Text>
+      <Text Id="channel1" Alignment="Left" TypographyId="channelNumber">
+        <Translation Language="GB">Channel 1</Translation>
+      </Text>
+      <Text Id="channel2" Alignment="Left" TypographyId="channelNumber">
+        <Translation Language="GB">Channel 2</Translation>
+      </Text>
+      <Text Id="statusHeating" Alignment="Left" TypographyId="status">
+        <Translation Language="GB">HEATING</Translation>
+      </Text>
+      <Text Id="statusIdle" Alignment="Left" TypographyId="status">
+        <Translation Language="GB">IDLE</Translation>
+      </Text>
+      <Text Id="statusAtSetpoint" Alignment="Center" TypographyId="status">
+        <Translation Language="GB">AT SETPOINT</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="status" Font="SpaceGrotesk-Bold.ttf" Size="14" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="measTemp" Font="SpaceGrotesk-SemiBold.ttf" Size="76" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="set" Font="SpaceGrotesk-SemiBold.ttf" Size="13" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="setPoint" Font="SpaceGrotesk-Bold.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="scaleLabels" Font="SpaceGrotesk-Regular.ttf" Size="12" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="stepButtons" Font="SpaceGrotesk-Bold.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="pill" Font="SpaceGrotesk-Bold.ttf" Size="16" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="badgeNumber" Font="SpaceGrotesk-Bold.ttf" Size="19" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="channelNumber" Font="SpaceGrotesk-SemiBold.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="detailLine" Font="SpaceGrotesk-Regular.ttf" Size="14" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="." WildcardCharacterRanges="0-9" />
+  </Typographies>
+</TextDatabase>

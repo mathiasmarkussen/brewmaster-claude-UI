@@ -1,0 +1,686 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "Screen1",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "backgroundBox",
+            "Width": 800,
+            "Height": 480,
+            "Color": {
+              "Red": 31,
+              "Green": 27,
+              "Blue": 21
+            }
+          },
+          {
+            "Type": "CircleProgress",
+            "Name": "channel1SetPointCircle",
+            "X": 24,
+            "Y": 72,
+            "Width": 352,
+            "Height": 352,
+            "Color": {
+              "Red": 112,
+              "Green": 78,
+              "Blue": 23
+            },
+            "CenterX": 176.0,
+            "CenterY": 176.0,
+            "Radius": 132.0,
+            "LineWidth": 22.0,
+            "StartAngle": -135.0,
+            "EndAngle": 135.0,
+            "CapPrecision": "Butt",
+            "FileNameBackground": "dial_track_ticks_352.png",
+            "ProgressRangeMin": 20,
+            "ProgressRangeMax": 100,
+            "ProgressInitialValue": 60
+          },
+          {
+            "Type": "CircleProgress",
+            "Name": "channel1TempCircle",
+            "X": 24,
+            "Y": 72,
+            "Width": 352,
+            "Height": 352,
+            "Color": {
+              "Red": 245,
+              "Green": 165,
+              "Blue": 36
+            },
+            "CenterX": 176.0,
+            "CenterY": 176.0,
+            "Radius": 132.0,
+            "LineWidth": 22.0,
+            "StartAngle": -135.0,
+            "EndAngle": 135.0,
+            "CapPrecision": "Butt",
+            "FileNameBackground": "dial_track_invisible_352.png",
+            "ProgressRangeMin": 20,
+            "ProgressRangeMax": 100,
+            "ProgressInitialValue": 50
+          },
+          {
+            "Type": "CircleProgress",
+            "Name": "channel2SetPointCircle",
+            "X": 425,
+            "Y": 72,
+            "Width": 352,
+            "Height": 352,
+            "Color": {
+              "Red": 75,
+              "Green": 94,
+              "Blue": 39
+            },
+            "CenterX": 176.0,
+            "CenterY": 176.0,
+            "Radius": 132.0,
+            "LineWidth": 22.0,
+            "StartAngle": -135.0,
+            "EndAngle": 135.0,
+            "CapPrecision": "Butt",
+            "FileNameBackground": "dial_track_ticks_352.png",
+            "ProgressRangeMin": 20,
+            "ProgressRangeMax": 100,
+            "ProgressInitialValue": 60
+          },
+          {
+            "Type": "CircleProgress",
+            "Name": "channel2TempCircle",
+            "X": 425,
+            "Y": 72,
+            "Width": 352,
+            "Height": 352,
+            "Color": {
+              "Red": 154,
+              "Green": 205,
+              "Blue": 75
+            },
+            "CenterX": 176.0,
+            "CenterY": 176.0,
+            "Radius": 132.0,
+            "LineWidth": 22.0,
+            "StartAngle": -135.0,
+            "EndAngle": 135.0,
+            "CapPrecision": "Butt",
+            "FileNameBackground": "dial_track_invisible_352.png",
+            "ProgressRangeMin": 20,
+            "ProgressRangeMax": 100,
+            "ProgressInitialValue": 50
+          },
+          {
+            "Type": "Box",
+            "Name": "dividerBox",
+            "X": 399,
+            "Width": 2,
+            "Height": 480,
+            "Color": {
+              "Red": 13,
+              "Green": 11,
+              "Blue": 8
+            }
+          },
+          {
+            "Type": "Image",
+            "Name": "ch1BadgeOff",
+            "X": 20,
+            "Y": 20,
+            "Width": 36,
+            "Height": 36,
+            "RelativeFilename": "badge_ch1_off.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "ch1BadgeOn",
+            "X": 20,
+            "Y": 20,
+            "Width": 36,
+            "Height": 36,
+            "RelativeFilename": "badge_ch1.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "ch2BadgeOff",
+            "X": 421,
+            "Y": 20,
+            "Width": 36,
+            "Height": 36,
+            "RelativeFilename": "badge_ch2_off.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "ch2BadgeOn",
+            "X": 421,
+            "Y": 20,
+            "Width": 36,
+            "Height": 36,
+            "RelativeFilename": "badge_ch2.png"
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "ch1PowerToggle",
+            "X": 287,
+            "Y": 16,
+            "Width": 92,
+            "Height": 44,
+            "Pressed": "pill_off.png",
+            "Released": "pill_on_amber.png"
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "ch2PowerToggle",
+            "X": 688,
+            "Y": 16,
+            "Width": 92,
+            "Height": 44,
+            "Pressed": "pill_off.png",
+            "Released": "pill_on_green.png"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ch1StepDownBtn",
+            "X": 120,
+            "Y": 360,
+            "Width": 74,
+            "Height": 52,
+            "Pressed": "btn_step_pressed.png",
+            "Released": "btn_step_normal.png",
+            "TextId": "__SingleUse_CP9D",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ch1StepUpBtn",
+            "X": 206,
+            "Y": 360,
+            "Width": 74,
+            "Height": 52,
+            "Pressed": "btn_step_pressed.png",
+            "Released": "btn_step_normal.png",
+            "TextId": "__SingleUse_1O24",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ch2StepDownBtn",
+            "X": 521,
+            "Y": 360,
+            "Width": 74,
+            "Height": 52,
+            "Pressed": "btn_step_pressed.png",
+            "Released": "btn_step_normal.png",
+            "TextId": "__SingleUse_8VEG",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "ch2StepUpBtn",
+            "X": 607,
+            "Y": 360,
+            "Width": 74,
+            "Height": 52,
+            "Pressed": "btn_step_pressed.png",
+            "Released": "btn_step_normal.png",
+            "TextId": "__SingleUse_6ZMM",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "statusText1",
+            "X": 90,
+            "Y": 170,
+            "Width": 220,
+            "Height": 14,
+            "TextId": "statusAtSetpoint",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 245,
+              "Green": 165,
+              "Blue": 36
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "tempText1",
+            "X": 90,
+            "Y": 186,
+            "Width": 220,
+            "Height": 97,
+            "TextId": "__SingleUse_ZMQO",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 244,
+              "Green": 239,
+              "Blue": 230
+            },
+            "Wildcard1": {
+              "TextId": "tempCh1"
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "setLabelText1",
+            "X": 138,
+            "Y": 311,
+            "Width": 23,
+            "Height": 13,
+            "TextId": "set",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 179,
+              "Green": 170,
+              "Blue": 154
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "setPointText1",
+            "X": 177,
+            "Y": 283,
+            "Width": 85,
+            "Height": 41,
+            "TextId": "__SingleUse_1IEM",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 245,
+              "Green": 165,
+              "Blue": 36
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "setPointCh1"
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "scaleLabel1_60",
+            "X": 185,
+            "Y": 72,
+            "Width": 28,
+            "Height": 12,
+            "TextId": "__SingleUse_Y1GX",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 179,
+              "Green": 170,
+              "Blue": 154
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "scaleLabel1_100",
+            "X": 320,
+            "Y": 354,
+            "Width": 34,
+            "Height": 12,
+            "TextId": "__SingleUse_2UVN",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 179,
+              "Green": 170,
+              "Blue": 154
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "scaleLabel1_20",
+            "X": 52,
+            "Y": 354,
+            "Width": 28,
+            "Height": 12,
+            "TextId": "__SingleUse_TFEV",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 179,
+              "Green": 170,
+              "Blue": 154
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "channel1Text",
+            "X": 66,
+            "Y": 25,
+            "Width": 92,
+            "Height": 20,
+            "TextId": "channel1",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 244,
+              "Green": 239,
+              "Blue": 230
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "statusText2",
+            "X": 491,
+            "Y": 170,
+            "Width": 220,
+            "Height": 14,
+            "TextId": "statusAtSetpoint",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 154,
+              "Green": 205,
+              "Blue": 75
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "tempText2",
+            "X": 491,
+            "Y": 186,
+            "Width": 220,
+            "Height": 97,
+            "TextId": "__SingleUse_6A16",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 244,
+              "Green": 239,
+              "Blue": 230
+            },
+            "Wildcard1": {
+              "TextId": "tempCh1"
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "setLabelText2",
+            "X": 538,
+            "Y": 311,
+            "Width": 23,
+            "Height": 13,
+            "TextId": "set",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 179,
+              "Green": 170,
+              "Blue": 154
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "setPointText2",
+            "X": 577,
+            "Y": 283,
+            "Width": 85,
+            "Height": 41,
+            "TextId": "__SingleUse_RYXS",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 154,
+              "Green": 205,
+              "Blue": 75
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "setPointCh1"
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "scaleLabel2_60",
+            "X": 586,
+            "Y": 72,
+            "Width": 28,
+            "Height": 12,
+            "TextId": "__SingleUse_UVZ7",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 179,
+              "Green": 170,
+              "Blue": 154
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "scaleLabel2_100",
+            "X": 721,
+            "Y": 354,
+            "Width": 34,
+            "Height": 12,
+            "TextId": "__SingleUse_ECUD",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 179,
+              "Green": 170,
+              "Blue": 154
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "scaleLabel2_20",
+            "X": 453,
+            "Y": 354,
+            "Width": 28,
+            "Height": 12,
+            "TextId": "__SingleUse_5Q35",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 179,
+              "Green": 170,
+              "Blue": 154
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "channel2Text",
+            "X": 467,
+            "Y": 25,
+            "Width": 95,
+            "Height": 20,
+            "TextId": "channel2",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 244,
+              "Green": 239,
+              "Blue": 230
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "detailLine1",
+            "X": 130,
+            "Y": 444,
+            "Width": 140,
+            "Height": 17,
+            "TextId": "__SingleUse_I69Z",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 179,
+              "Green": 170,
+              "Blue": 154
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "ch1Status"
+            },
+            "Wildcard2": {
+              "TextId": "ch1outputPct"
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "detailLine2",
+            "X": 531,
+            "Y": 444,
+            "Width": 140,
+            "Height": 17,
+            "TextId": "__SingleUse_QD84",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 179,
+              "Green": 170,
+              "Blue": 154
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "ch1Status"
+            },
+            "Wildcard2": {
+              "TextId": "ch1outputPct"
+            }
+          },
+          {
+            "Type": "LineProgress",
+            "Name": "lineProgressOutputCh1",
+            "X": 23,
+            "Y": 432,
+            "Width": 352,
+            "Height": 6,
+            "Color": {
+              "Red": 245,
+              "Green": 165,
+              "Blue": 36
+            },
+            "StartX": 3.0,
+            "StartY": 3.0,
+            "EndY": 3.0,
+            "EndX": 349.0,
+            "LineWidth": 6.0,
+            "LineEndingStyle": "Round",
+            "FileNameBackground": "output_bar_track_352x6.png",
+            "ProgressRangeMax": 100,
+            "ProgressInitialValue": 42
+          },
+          {
+            "Type": "LineProgress",
+            "Name": "lineProgressOutputCh2",
+            "X": 424,
+            "Y": 432,
+            "Width": 352,
+            "Height": 6,
+            "Color": {
+              "Red": 154,
+              "Green": 205,
+              "Blue": 75
+            },
+            "StartX": 3.0,
+            "StartY": 3.0,
+            "EndY": 3.0,
+            "EndX": 349.0,
+            "LineWidth": 6.0,
+            "LineEndingStyle": "Round",
+            "FileNameBackground": "output_bar_track_352x6.png",
+            "ProgressRangeMax": 100,
+            "ProgressInitialValue": 10
+          }
+        ],
+        "Interactions": []
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "ClaudeUI",
+    "Resolution": {
+      "Width": 800,
+      "Height": 480
+    },
+    "SelectedColorDepth": 24,
+    "StartupScreenName": "Screen1",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "touchgfx",
+    "UIPath": ".",
+    "ApplicationTemplateName": "Simulator",
+    "ApplicationTemplateVersion": "2.0.0",
+    "ApplicationTemplateDescription": "Simulator Application Template",
+    "AvailableColorDepths": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      24
+    ],
+    "AvailableLCDs": {
+      "1": "LCD1bpp",
+      "2": "LCD2bpp",
+      "4": "LCD4bpp",
+      "8": "LCD8bpp_ARGB2222",
+      "16": "LCD16bpp",
+      "24": "LCD24bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD24bpp": {
+        "Id": "LCD24bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommand": "",
+    "FlashTargetCommand": "",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "AdditionalFeatures": [
+      "VectorFonts"
+    ]
+  },
+  "Version": "4.27.0",
+  "CreatedBy": "4.27.0"
+}

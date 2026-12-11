@@ -7,22 +7,24 @@
 #include <touchgfx/Bitmap.hpp>
 
 const uint16_t BITMAP_BACKGROUND_800X480_ID = 0;
-const uint16_t BITMAP_BADGE_AMBER_ID = 1;
-const uint16_t BITMAP_BADGE_GREEN_ID = 2;
-const uint16_t BITMAP_BADGE_OFF_ID = 3;
-const uint16_t BITMAP_BTN_STEP_NORMAL_ID = 4;
-const uint16_t BITMAP_BTN_STEP_PRESSED_ID = 5;
-const uint16_t BITMAP_DIAL_TRACK_INVISIBLE_352_ID = 6;
-const uint16_t BITMAP_DIAL_TRACK_TICKS_352_ID = 7;
-const uint16_t BITMAP_KNOB_AMBER_ID = 8;
-const uint16_t BITMAP_KNOB_AMBER_PRESSED_ID = 9;
-const uint16_t BITMAP_KNOB_GREEN_ID = 10;
-const uint16_t BITMAP_KNOB_GREEN_PRESSED_ID = 11;
-const uint16_t BITMAP_KNOB_OFF_ID = 12;
-const uint16_t BITMAP_KNOB_OFF_PRESSED_ID = 13;
-const uint16_t BITMAP_PILL_OFF_ID = 14;
-const uint16_t BITMAP_PILL_ON_AMBER_ID = 15;
-const uint16_t BITMAP_PILL_ON_GREEN_ID = 16;
+const uint16_t BITMAP_BADGE_CH1_ID = 1;
+const uint16_t BITMAP_BADGE_CH1_OFF_ID = 2;
+const uint16_t BITMAP_BADGE_CH2_ID = 3;
+const uint16_t BITMAP_BADGE_CH2_OFF_ID = 4;
+const uint16_t BITMAP_BTN_STEP_NORMAL_ID = 5;
+const uint16_t BITMAP_BTN_STEP_PRESSED_ID = 6;
+const uint16_t BITMAP_DIAL_TRACK_INVISIBLE_352_ID = 7;
+const uint16_t BITMAP_DIAL_TRACK_TICKS_352_ID = 8;
+const uint16_t BITMAP_KNOB_AMBER_ID = 9;
+const uint16_t BITMAP_KNOB_AMBER_PRESSED_ID = 10;
+const uint16_t BITMAP_KNOB_GREEN_ID = 11;
+const uint16_t BITMAP_KNOB_GREEN_PRESSED_ID = 12;
+const uint16_t BITMAP_KNOB_OFF_ID = 13;
+const uint16_t BITMAP_KNOB_OFF_PRESSED_ID = 14;
+const uint16_t BITMAP_OUTPUT_BAR_TRACK_352X6_ID = 15;
+const uint16_t BITMAP_PILL_OFF_ID = 16;
+const uint16_t BITMAP_PILL_ON_AMBER_ID = 17;
+const uint16_t BITMAP_PILL_ON_GREEN_ID = 18;
 
 namespace BitmapDatabase
 {

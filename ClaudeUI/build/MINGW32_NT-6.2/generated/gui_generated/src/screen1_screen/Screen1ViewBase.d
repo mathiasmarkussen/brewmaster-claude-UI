@@ -46,6 +46,8 @@ build/MINGW32_NT-6.2/generated/gui_generated/src/screen1_screen/Screen1ViewBase.
  gui/include/gui/screen1_screen/Screen1Presenter.hpp \
  gui/include/gui/model/ModelListener.hpp \
  touchgfx/framework/include/touchgfx/widgets/Box.hpp \
+ gui/include/gui/containers/channelControls.hpp \
+ generated/gui_generated/include/gui_generated/containers/channelControlsBase.hpp \
  touchgfx/framework/include/touchgfx/containers/progress_indicators/CircleProgress.hpp \
  touchgfx/framework/include/touchgfx/containers/progress_indicators/AbstractProgressIndicator.hpp \
  touchgfx/framework/include/touchgfx/EasingEquations.hpp \
@@ -72,9 +74,29 @@ build/MINGW32_NT-6.2/generated/gui_generated/src/screen1_screen/Screen1ViewBase.
  touchgfx/framework/include/touchgfx/Texts.hpp \
  touchgfx/framework/include/touchgfx/widgets/TextArea.hpp \
  touchgfx/framework/include/touchgfx/widgets/TextAreaWithWildcard.hpp \
- touchgfx/framework/include/touchgfx/canvas_widget_renderer/CanvasWidgetRenderer.hpp \
- generated/images/include/images/BitmapDatabase.hpp \
- generated/texts/include/texts/TextKeysAndLanguages.hpp
+ touchgfx/framework/include/touchgfx/containers/progress_indicators/LineProgress.hpp \
+ touchgfx/framework/include/touchgfx/widgets/canvas/Line.hpp \
+ gui/include/gui/containers/slideKnob.hpp \
+ generated/gui_generated/include/gui_generated/containers/slideKnobBase.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/Buttons.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/AnimatedImageButtonStyle.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/AbstractButtonContainer.hpp \
+ touchgfx/framework/include/touchgfx/widgets/AnimatedImage.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/BoxWithBorderButtonStyle.hpp \
+ touchgfx/framework/include/touchgfx/widgets/BoxWithBorder.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/ClickButtonTrigger.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/IconButtonStyle.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/ImageButtonStyle.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/RepeatButtonTrigger.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/TextButtonStyle.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/TiledImageButtonStyle.hpp \
+ touchgfx/framework/include/touchgfx/widgets/TiledImage.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/ToggleButtonTrigger.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/TouchButtonTrigger.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/TwoWildcardTextButtonStyle.hpp \
+ touchgfx/framework/include/touchgfx/containers/buttons/WildcardTextButtonStyle.hpp \
+ touchgfx/framework/include/touchgfx/mixins/Draggable.hpp \
+ touchgfx/framework/include/touchgfx/canvas_widget_renderer/CanvasWidgetRenderer.hpp
 generated/gui_generated/include/gui_generated/screen1_screen/Screen1ViewBase.hpp:
 gui/include/gui/common/FrontendApplication.hpp:
 generated/gui_generated/include/gui_generated/common/FrontendApplicationBase.hpp:
@@ -122,6 +144,8 @@ touchgfx/framework/include/mvp/View.hpp:
 gui/include/gui/screen1_screen/Screen1Presenter.hpp:
 gui/include/gui/model/ModelListener.hpp:
 touchgfx/framework/include/touchgfx/widgets/Box.hpp:
+gui/include/gui/containers/channelControls.hpp:
+generated/gui_generated/include/gui_generated/containers/channelControlsBase.hpp:
 touchgfx/framework/include/touchgfx/containers/progress_indicators/CircleProgress.hpp:
 touchgfx/framework/include/touchgfx/containers/progress_indicators/AbstractProgressIndicator.hpp:
 touchgfx/framework/include/touchgfx/EasingEquations.hpp:
@@ -148,6 +172,26 @@ touchgfx/framework/include/touchgfx/TypedText.hpp:
 touchgfx/framework/include/touchgfx/Texts.hpp:
 touchgfx/framework/include/touchgfx/widgets/TextArea.hpp:
 touchgfx/framework/include/touchgfx/widgets/TextAreaWithWildcard.hpp:
+touchgfx/framework/include/touchgfx/containers/progress_indicators/LineProgress.hpp:
+touchgfx/framework/include/touchgfx/widgets/canvas/Line.hpp:
+gui/include/gui/containers/slideKnob.hpp:
+generated/gui_generated/include/gui_generated/containers/slideKnobBase.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/Buttons.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/AnimatedImageButtonStyle.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/AbstractButtonContainer.hpp:
+touchgfx/framework/include/touchgfx/widgets/AnimatedImage.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/BoxWithBorderButtonStyle.hpp:
+touchgfx/framework/include/touchgfx/widgets/BoxWithBorder.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/ClickButtonTrigger.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/IconButtonStyle.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/ImageButtonStyle.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/RepeatButtonTrigger.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/TextButtonStyle.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/TiledImageButtonStyle.hpp:
+touchgfx/framework/include/touchgfx/widgets/TiledImage.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/ToggleButtonTrigger.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/TouchButtonTrigger.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/TwoWildcardTextButtonStyle.hpp:
+touchgfx/framework/include/touchgfx/containers/buttons/WildcardTextButtonStyle.hpp:
+touchgfx/framework/include/touchgfx/mixins/Draggable.hpp:
 touchgfx/framework/include/touchgfx/canvas_widget_renderer/CanvasWidgetRenderer.hpp:
-generated/images/include/images/BitmapDatabase.hpp:
-generated/texts/include/texts/TextKeysAndLanguages.hpp:

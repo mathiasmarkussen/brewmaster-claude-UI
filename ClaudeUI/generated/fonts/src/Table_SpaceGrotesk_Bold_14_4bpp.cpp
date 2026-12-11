@@ -5,19 +5,27 @@
 FONT_TABLE_LOCATION_FLASH_PRAGMA
 KEEP extern const touchgfx::GlyphNode glyphs_SpaceGrotesk_Bold_14_4bpp[] FONT_TABLE_LOCATION_FLASH_ATTRIBUTE = {
     {     0, 0x0020,   0,   0,   0,   0,   4,   0,   0, 0x00 }, // space
-    {     0, 0x003F,   8,  10,  10,   0,   8,   0,   1, 0x00 }, // question
-    {    40, 0x0041,   9,  10,  10,   0,   9,   1,   2, 0x00 }, // A
-    {    90, 0x0044,   9,  10,  10,   0,   9,   0,   0, 0x00 }, // D
-    {   140, 0x0045,   8,  10,  10,   0,   8,   0,   0, 0x00 }, // E
-    {   180, 0x0047,   9,  10,  10,   0,   9,   0,   0, 0x00 }, // G
-    {   230, 0x0048,   9,  10,  10,   0,   9,   0,   0, 0x00 }, // H
-    {   280, 0x0049,   3,  10,  10,   0,   4,   0,   0, 0x00 }, // I
-    {   300, 0x004C,   8,  10,  10,   0,   8,   0,   0, 0x00 }, // L
-    {   340, 0x004E,   9,  10,  10,   0,   9,   0,   0, 0x00 }, // N
-    {   390, 0x004F,   9,  10,  10,   0,   9,   0,   0, 0x00 }, // O
-    {   440, 0x0050,   9,  10,  10,   0,   8,   0,   0, 0x00 }, // P
-    {   490, 0x0053,   8,  10,  10,   0,   8,   0,   0, 0x00 }, // S
-    {   530, 0x0054,   8,  10,  10,   0,   8,   3,   2, 0x00 }  // T
+    {     0, 0x0030,   9,  10,  10,   0,   9,   0,   0, 0x00 }, // zero
+    {    50, 0x0031,   6,  10,  10,   0,   6,   0,   0, 0x00 }, // one
+    {    80, 0x003F,   8,  10,  10,   0,   8,   0,   1, 0x00 }, // question
+    {   120, 0x0041,   9,  10,  10,   0,   9,   1,   2, 0x00 }, // A
+    {   170, 0x0044,   9,  10,  10,   0,   9,   0,   0, 0x00 }, // D
+    {   220, 0x0045,   8,  10,  10,   0,   8,   0,   0, 0x00 }, // E
+    {   260, 0x0047,   9,  10,  10,   0,   9,   0,   0, 0x00 }, // G
+    {   310, 0x0048,   9,  10,  10,   0,   9,   0,   0, 0x00 }, // H
+    {   360, 0x0049,   3,  10,  10,   0,   4,   0,   0, 0x00 }, // I
+    {   380, 0x004C,   8,  10,  10,   0,   8,   0,   0, 0x00 }, // L
+    {   420, 0x004E,   9,  10,  10,   0,   9,   0,   0, 0x00 }, // N
+    {   470, 0x004F,   9,  10,  10,   0,   9,   0,   0, 0x00 }, // O
+    {   520, 0x0050,   9,  10,  10,   0,   8,   0,   0, 0x00 }, // P
+    {   570, 0x0053,   8,  10,  10,   0,   8,   0,   0, 0x00 }, // S
+    {   610, 0x0054,   8,  10,  10,   0,   8,   3,   2, 0x00 }, // T
+    {   650, 0x0064,   8,  10,  10,   0,   9,   5,   1, 0x00 }, // d
+    {   690, 0x0067,   8,  10,   7,   0,   9,   6,   1, 0x00 }, // g
+    {   730, 0x0069,   3,  10,  10,   0,   4,   0,   0, 0x00 }, // i
+    {   750, 0x006C,   2,  10,  10,   1,   4,   0,   0, 0x00 }, // l
+    {   760, 0x006E,   7,   7,   7,   1,   9,   7,   1, 0x00 }, // n
+    {   788, 0x006F,   8,   7,   7,   0,   9,   8,   1, 0x00 }  // o
 };
 
 // SpaceGrotesk_Bold_14_4bpp
@@ -35,6 +43,6 @@ touchgfx::GeneratedFont& getFont_SpaceGrotesk_Bold_14_4bpp();
 
 touchgfx::GeneratedFont& getFont_SpaceGrotesk_Bold_14_4bpp()
 {
-    static touchgfx::GeneratedFont SpaceGrotesk_Bold_14_4bpp(glyphs_SpaceGrotesk_Bold_14_4bpp, 14, 14, 14, 0, 0, 4, 1, 0, 1, unicodes_SpaceGrotesk_Bold_14_4bpp, kerning_SpaceGrotesk_Bold_14_4bpp, 63, 0, 0, 0);
+    static touchgfx::GeneratedFont SpaceGrotesk_Bold_14_4bpp(glyphs_SpaceGrotesk_Bold_14_4bpp, 22, 17, 14, 0, 0, 4, 1, 0, 1, unicodes_SpaceGrotesk_Bold_14_4bpp, kerning_SpaceGrotesk_Bold_14_4bpp, 63, 0, 0, 0);
     return SpaceGrotesk_Bold_14_4bpp;
 }

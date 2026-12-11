@@ -4,11 +4,18 @@
 
 FONT_TABLE_LOCATION_FLASH_PRAGMA
 KEEP extern const touchgfx::GlyphNode glyphs_SpaceGrotesk_Bold_40_4bpp[] FONT_TABLE_LOCATION_FLASH_ATTRIBUTE = {
-    {     0, 0x002E,   8,   9,   8,   2,  12,   0,   0, 0x00 }, // period
-    {    36, 0x0033,  22,  30,  29,   1,  24,   0,   0, 0x00 }, // three
-    {   366, 0x0035,  22,  30,  29,   1,  24,   0,   0, 0x00 }, // five
-    {   696, 0x0036,  22,  31,  30,   2,  25,   0,   0, 0x00 }, // six
-    {  1037, 0x003F,  21,  31,  30,   1,  23,   0,   0, 0x00 }  // question
+    {     0, 0x002E,   8,   9,   8,   2,  12,   0,   1, 0x00 }, // period
+    {    36, 0x0030,  22,  31,  30,   2,  26,   0,   0, 0x00 }, // zero
+    {   377, 0x0031,  16,  29,  29,   0,  18,   1,   4, 0x00 }, // one
+    {   609, 0x0032,  22,  30,  30,   1,  24,   0,   0, 0x00 }, // two
+    {   939, 0x0033,  22,  30,  29,   1,  24,   0,   0, 0x00 }, // three
+    {  1269, 0x0034,  24,  29,  29,   1,  25,   5,   2, 0x00 }, // four
+    {  1617, 0x0035,  22,  30,  29,   1,  24,   0,   0, 0x00 }, // five
+    {  1947, 0x0036,  22,  31,  30,   2,  25,   0,   0, 0x00 }, // six
+    {  2288, 0x0037,  21,  29,  29,   1,  22,   7,   5, 0x00 }, // seven
+    {  2607, 0x0038,  22,  31,  30,   1,  24,   0,   0, 0x00 }, // eight
+    {  2948, 0x0039,  22,  31,  30,   1,  25,   0,   0, 0x00 }, // nine
+    {  3289, 0x003F,  21,  31,  30,   1,  23,   0,   0, 0x00 }  // question
 };
 
 // SpaceGrotesk_Bold_40_4bpp
@@ -26,6 +33,6 @@ touchgfx::GeneratedFont& getFont_SpaceGrotesk_Bold_40_4bpp();
 
 touchgfx::GeneratedFont& getFont_SpaceGrotesk_Bold_40_4bpp()
 {
-    static touchgfx::GeneratedFont SpaceGrotesk_Bold_40_4bpp(glyphs_SpaceGrotesk_Bold_40_4bpp, 5, 41, 40, 0, 0, 4, 1, 0, 0, unicodes_SpaceGrotesk_Bold_40_4bpp, kerning_SpaceGrotesk_Bold_40_4bpp, 63, 0, 0, 0);
+    static touchgfx::GeneratedFont SpaceGrotesk_Bold_40_4bpp(glyphs_SpaceGrotesk_Bold_40_4bpp, 12, 41, 40, 0, 0, 4, 1, 0, 0, unicodes_SpaceGrotesk_Bold_40_4bpp, kerning_SpaceGrotesk_Bold_40_4bpp, 63, 0, 0, 0);
     return SpaceGrotesk_Bold_40_4bpp;
 }

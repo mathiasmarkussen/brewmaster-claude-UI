@@ -3,7 +3,6 @@
 /*********************************************************************************/
 #include <gui_generated/containers/slideKnobBase.hpp>
 #include <images/BitmapDatabase.hpp>
-#include <touchgfx/Color.hpp>
 
 slideKnobBase::slideKnobBase()
 {
@@ -17,12 +16,6 @@ slideKnobBase::slideKnobBase()
     unPressedImg.setBitmap(touchgfx::Bitmap(BITMAP_KNOB_AMBER_PRESSED_ID));
     unPressedImg.setVisible(false);
     add(unPressedImg);
-
-    button.setBoxWithBorderPosition(0, 0, 0, 0);
-    button.setBorderSize(5);
-    button.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(0, 102, 153), touchgfx::Color::getColorFromRGB(0, 153, 204), touchgfx::Color::getColorFromRGB(0, 51, 102), touchgfx::Color::getColorFromRGB(51, 102, 153));
-    button.setPosition(0, 0, 39, 39);
-    add(button);
 }
 
 slideKnobBase::~slideKnobBase()

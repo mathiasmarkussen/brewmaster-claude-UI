@@ -15,7 +15,6 @@
 #include <touchgfx/widgets/TextAreaWithWildcard.hpp>
 #include <touchgfx/containers/progress_indicators/LineProgress.hpp>
 #include <gui/containers/slideKnob.hpp>
-#include <touchgfx/mixins/Draggable.hpp>
 
 class channelControlsBase : public touchgfx::Container
 {
@@ -60,7 +59,7 @@ protected:
     touchgfx::TextAreaWithTwoWildcards detailLine;
     touchgfx::LineProgress lineProgressOutput;
     touchgfx::PainterRGB888 lineProgressOutputPainter;
-    touchgfx::Draggable< slideKnob > knob;
+    slideKnob knob;
 
     /*
      * Wildcard Buffers

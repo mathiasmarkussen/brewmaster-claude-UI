@@ -7,7 +7,6 @@
 #include <gui/common/FrontendApplication.hpp>
 #include <touchgfx/containers/Container.hpp>
 #include <touchgfx/widgets/Image.hpp>
-#include <touchgfx/containers/buttons/Buttons.hpp>
 
 class slideKnobBase : public touchgfx::Container
 {
@@ -26,7 +25,6 @@ protected:
      */
     touchgfx::Image pressedImg;
     touchgfx::Image unPressedImg;
-    touchgfx::BoxWithBorderButtonStyle< touchgfx::ClickButtonTrigger >  button;
 
 private:
 

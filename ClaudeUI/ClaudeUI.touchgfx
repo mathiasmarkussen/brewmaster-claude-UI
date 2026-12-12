@@ -356,8 +356,7 @@
             "Y": 60,
             "Width": 78,
             "Height": 78,
-            "CustomContainerDefinitionName": "slideKnob",
-            "Draggable": true
+            "CustomContainerDefinitionName": "slideKnob"
           }
         ],
         "Interactions": [
@@ -395,38 +394,6 @@
             "Height": 78,
             "Visible": false,
             "RelativeFilename": "knob_amber_pressed.png"
-          },
-          {
-            "Type": "FlexButton",
-            "Name": "button",
-            "Width": 39,
-            "Height": 39,
-            "ButtonTrigger": {
-              "Type": "ClickButtonTrigger"
-            },
-            "ButtonStyles": [
-              {
-                "Type": "BoxWithBorderButtonStyle",
-                "BorderSize": 5,
-                "ColorReleased": {
-                  "Green": 102,
-                  "Blue": 153
-                },
-                "ColorPressed": {
-                  "Green": 153,
-                  "Blue": 204
-                },
-                "ColorBorderReleased": {
-                  "Green": 51,
-                  "Blue": 102
-                },
-                "ColorBorderPressed": {
-                  "Red": 51,
-                  "Green": 102,
-                  "Blue": 153
-                }
-              }
-            ]
           }
         ],
         "Interactions": []

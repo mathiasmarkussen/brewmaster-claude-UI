@@ -19,6 +19,12 @@ public:
 protected:
     void applyPowerAppearance(bool off);
 
+    /**
+     * Drag callback registered on the knob. Converts the global touch
+     * position to an angle on the dial ring and updates the setpoint.
+     */
+    void knobDragged(int16_t globalX, int16_t globalY);
+
     uint8_t channel_ = 1;          // 1 = amber, 2 = green (see setColors)
     int savedOutputValue = 42;     // output % before switching off (Designer initial value)
 };

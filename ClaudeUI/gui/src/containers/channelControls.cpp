@@ -9,6 +9,10 @@ channelControls::channelControls()
 void channelControls::initialize()
 {
     channelControlsBase::initialize();
+
+    // The knob reports the global touch position on press and while
+    // sliding; knobDragged() converts it to a setpoint.
+    knob.setDragCallback(touchgfx::Callback<channelControls, int16_t, int16_t>(this, &channelControls::knobDragged));
 }
 
 void channelControls::setColors(uint8_t channel)
@@ -79,13 +83,40 @@ void channelControls::setSetpoint(float setpoint)
     int16_t x = cx + (int16_t)lroundf(R * sinf(theta)) - offset;
     int16_t y = cy - (int16_t)lroundf(R * cosf(theta)) - offset;
 
+    knob.invalidate();
     knob.setXY(x, y);
+    knob.invalidate();
 
     setPointCircle.setValue(setpoint);
 
     Unicode::snprintfFloat(setPointTextBuffer, SETPOINTTEXT_SIZE, "%.1f", setpoint);
     setPointText.invalidate();
+}
 
+void channelControls::knobDragged(int16_t globalX, int16_t globalY)
+{
+    constexpr float PI = 3.14159265f;
+
+    // Ring center in channelControls-local coordinates (both channels);
+    // add the widget's global position to get the screen-space center.
+    const int16_t cx = 200;
+    const int16_t cy = 248;
+
+    // Angle from the ring center, 0 deg = straight up, positive clockwise.
+    float theta = atan2f((float)(globalX - cx), (float)(cy - globalY)) * 180.0f / PI;
+
+    // Clamp to the dial's travel range (-135 deg .. +135 deg).
+    if (theta < -135.0f)
+    {
+        theta = -135.0f;
+    }
+    else if (theta > 135.0f)
+    {
+        theta = 135.0f;
+    }
+
+    // Map the angle onto the 20..100 setpoint range.
+    setSetpoint(20.0f + 80.0f * (theta + 135.0f) / 270.0f);
 }
 
 void channelControls::togglePower()

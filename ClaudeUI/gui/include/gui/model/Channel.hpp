@@ -12,9 +12,12 @@ struct Channel
     float setpoint;      ///< Target temperature (deg C)
     float currentTemp;   ///< Simulated current temperature (deg C)
     bool on;             ///< True while the channel is heating
+    bool probeConnected; ///< True while a temperature probe is connected
 
-    Channel(float initialSetpoint = 20.0f, float initialTemp = 20.0f, bool initialOn = false)
-        : setpoint(initialSetpoint), currentTemp(initialTemp), on(initialOn)
+    Channel(float initialSetpoint = 20.0f, float initialTemp = 20.0f, bool initialOn = false,
+            bool initialProbeConnected = true)
+        : setpoint(initialSetpoint), currentTemp(initialTemp), on(initialOn),
+          probeConnected(initialProbeConnected)
     {
     }
 };

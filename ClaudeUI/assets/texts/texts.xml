@@ -76,7 +76,7 @@
   </Texts>
   <Typographies>
     <Typography Id="status" Font="SpaceGrotesk-Bold.ttf" Size="14" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
-    <Typography Id="measTemp" Font="SpaceGrotesk-SemiBold.ttf" Size="76" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="." WildcardCharacterRanges="0-9" />
+    <Typography Id="measTemp" Font="SpaceGrotesk-SemiBold.ttf" Size="76" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="-, ." WildcardCharacterRanges="0-9" />
     <Typography Id="set" Font="SpaceGrotesk-SemiBold.ttf" Size="13" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
     <Typography Id="setPoint" Font="SpaceGrotesk-Bold.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="." WildcardCharacterRanges="0-9" />
     <Typography Id="scaleLabels" Font="SpaceGrotesk-Regular.ttf" Size="12" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />

@@ -9,8 +9,8 @@ namespace
 
 Model::Model()
     : modelListener(0)
-    , channel1(60.0f, AMBIENT_TEMP, false)
-    , channel2(80.0f, AMBIENT_TEMP, false)
+    , channel1(60.0f, AMBIENT_TEMP, false, true)
+    , channel2(80.0f, AMBIENT_TEMP, false, false)
     , tickCounter(0)
 {
 

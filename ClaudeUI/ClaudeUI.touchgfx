@@ -205,7 +205,7 @@
             "Wildcard1": {
               "TextId": "tempCh1",
               "UseBuffer": true,
-              "BufferSize": 10
+              "BufferSize": 5
             }
           },
           {

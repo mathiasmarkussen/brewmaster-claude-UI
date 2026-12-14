@@ -64,7 +64,7 @@ protected:
     /*
      * Wildcard Buffers
      */
-    static const uint16_t TEMPTEXT_SIZE = 10;
+    static const uint16_t TEMPTEXT_SIZE = 5;
     touchgfx::Unicode::UnicodeChar tempTextBuffer[TEMPTEXT_SIZE];
     static const uint16_t SETPOINTTEXT_SIZE = 5;
     touchgfx::Unicode::UnicodeChar setPointTextBuffer[SETPOINTTEXT_SIZE];

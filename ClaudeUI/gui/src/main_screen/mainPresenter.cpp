@@ -15,6 +15,9 @@ Channel& mainPresenter::channel(uint8_t id)
 
 void mainPresenter::onModelTick()
 {
+    view.getChannel1Controls().setProbeConnected(channel(1).probeConnected);
+    view.getChannel2Controls().setProbeConnected(channel(2).probeConnected);
+
     view.getChannel1Controls().setCurrentTemp(channel(1).currentTemp);
     view.getChannel2Controls().setCurrentTemp(channel(2).currentTemp);
 }

@@ -1,3 +1,4 @@
+#include <cstdlib>
 #include <gui/containers/channelControls.hpp>
 #include <cmath>
 
@@ -100,10 +101,36 @@ void channelControls::setSetpoint(float setpoint)
 
 void channelControls::setCurrentTemp(float temp)
 {
+    lastTemp_ = temp;
+
+    if (!probeConnected_)
+    {
+        // No probe: the arc is empty and the text shows "--.-".
+        tempCircle.setValue(20); // range minimum (see setRange in the Designer)
+        Unicode::strncpy(tempTextBuffer, "--.-", TEMPTEXT_SIZE);
+        tempText.invalidate();
+        // power toggle is off
+        powerToggle.forceState(true);
+        return;
+    }
+
     tempCircle.setValue(temp);
 
     Unicode::snprintfFloat(tempTextBuffer, TEMPTEXT_SIZE, "%.1f", temp);
     tempText.invalidate();
+}
+
+void channelControls::setProbeConnected(bool connected)
+{
+    if (probeConnected_ == connected)
+    {
+        return;
+    }
+    probeConnected_ = connected;
+
+    // Re-render immediately with the last known temperature so the change
+    // is visible without waiting for the next ~1 Hz model tick.
+    setCurrentTemp(lastTemp_);
 }
 
 void channelControls::setSetpointCallback(touchgfx::GenericCallback<float, uint8_t>* cb)
@@ -142,6 +169,14 @@ void channelControls::togglePower()
     // ToggleButton swaps its bitmaps on release, before this callback runs,
     // so getState() == true means the OFF pill is now showing.
     const bool off = powerToggle.getState();
+
+    if (!off && !probeConnected_)
+    {
+        // No probe connected: refuse to switch on and revert the toggle,
+        // so the OFF pill is shown again.
+        powerToggle.forceState(true);
+        return;
+    }
 
     if (off)
     {

@@ -1,6 +1,9 @@
 #ifndef MAINPRESENTER_HPP
 #define MAINPRESENTER_HPP
 
+#include <stdint.h>
+
+#include <gui/model/Channel.hpp>
 #include <gui/model/ModelListener.hpp>
 #include <mvp/Presenter.hpp>
 
@@ -26,6 +29,12 @@ public:
     virtual void deactivate();
 
     virtual ~mainPresenter() {}
+
+    /**
+     * Access to the channel state (ids: 1 = amber, 2 = green).
+     * The model is bound during makeTransition before activate().
+     */
+    Channel& channel(uint8_t id);
 
 private:
     mainPresenter();

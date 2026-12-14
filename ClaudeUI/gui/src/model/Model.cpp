@@ -47,4 +47,9 @@ void Model::tick()
     {
         channel2.currentTemp += (AMBIENT_TEMP - channel2.currentTemp) * 0.02f;
     }
+
+    if (modelListener)
+    {
+        modelListener->onModelTick();
+    }
 }

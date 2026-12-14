@@ -3,6 +3,7 @@
 
 #include <gui_generated/containers/channelControlsBase.hpp>
 #include <images/BitmapDatabase.hpp>
+#include <touchgfx/Callback.hpp>
 #include <touchgfx/Color.hpp>
 
 class channelControls : public channelControlsBase
@@ -16,6 +17,23 @@ public:
     virtual void setColors(uint8_t channel);
     virtual void setSetpoint(float setpoint);
     virtual void togglePower() override;
+
+    /**
+     * Updates the current-temperature display (arc + text) from the model.
+     *
+     * @param temp Current temperature in deg C.
+     */
+    virtual void setCurrentTemp(float temp);
+
+    /**
+     * Registers a callback invoked whenever the setpoint changes (knob drag or
+     * programmatic setSetpoint). The callback receives the new setpoint and
+     * this container's channel id.
+     *
+     * @param cb Callback, or 0 to unregister.
+     */
+    void setSetpointCallback(touchgfx::GenericCallback<float, uint8_t>* cb);
+
 protected:
     void applyPowerAppearance(bool off);
 
@@ -27,6 +45,7 @@ protected:
 
     uint8_t channel_ = 1;          // 1 = amber, 2 = green (see setColors)
     int savedOutputValue = 42;     // output % before switching off (Designer initial value)
+    touchgfx::GenericCallback<float, uint8_t>* setpointCallback_ = 0;
 };
 
 #endif // CHANNELCONTROLS_HPP

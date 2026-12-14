@@ -11,6 +11,16 @@ public:
     virtual ~mainView() {}
     virtual void setupScreen();
     virtual void tearDownScreen();
+
+    /**
+     * Access to the channel 1 (amber) controls container.
+     */
+    channelControls& getChannel1Controls() { return channel1Controls; }
+
+    /**
+     * Access to the channel 2 (green) controls container.
+     */
+    channelControls& getChannel2Controls() { return channel2Controls; }
 protected:
 };
 

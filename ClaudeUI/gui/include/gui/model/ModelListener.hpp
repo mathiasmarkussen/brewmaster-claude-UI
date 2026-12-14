@@ -14,6 +14,12 @@ public:
     {
         model = m;
     }
+
+    /**
+     * Called by Model::tick() after a temperature sample is produced.
+     * Override in a presenter to push the new channel state to the UI.
+     */
+    virtual void onModelTick() {}
 protected:
     Model* model;
 };

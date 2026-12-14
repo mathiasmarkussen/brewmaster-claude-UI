@@ -91,6 +91,24 @@ void channelControls::setSetpoint(float setpoint)
 
     Unicode::snprintfFloat(setPointTextBuffer, SETPOINTTEXT_SIZE, "%.1f", setpoint);
     setPointText.invalidate();
+
+    if (setpointCallback_ != 0 && setpointCallback_->isValid())
+    {
+        setpointCallback_->execute(setpoint, channel_);
+    }
+}
+
+void channelControls::setCurrentTemp(float temp)
+{
+    tempCircle.setValue(temp);
+
+    Unicode::snprintfFloat(tempTextBuffer, TEMPTEXT_SIZE, "%.1f", temp);
+    tempText.invalidate();
+}
+
+void channelControls::setSetpointCallback(touchgfx::GenericCallback<float, uint8_t>* cb)
+{
+    setpointCallback_ = cb;
 }
 
 void channelControls::knobDragged(int16_t globalX, int16_t globalY)

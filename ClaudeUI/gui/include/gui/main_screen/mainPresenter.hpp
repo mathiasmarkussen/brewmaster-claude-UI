@@ -6,6 +6,7 @@
 #include <gui/model/Channel.hpp>
 #include <gui/model/ModelListener.hpp>
 #include <mvp/Presenter.hpp>
+#include <touchgfx/Callback.hpp>
 
 using namespace touchgfx;
 
@@ -36,10 +37,23 @@ public:
      */
     Channel& channel(uint8_t id);
 
+    /**
+     * ModelListener hook: called on every model sample tick (~1 Hz).
+     * Pushes the current temperatures from the model into the UI.
+     */
+    virtual void onModelTick() override;
+
+    /**
+     * Setpoint-change callback target (registered on both channelControls
+     * containers). Writes the new setpoint into the model.
+     */
+    void onSetpointChanged(float setpoint, uint8_t id);
+
 private:
     mainPresenter();
 
     mainView& view;
+    touchgfx::Callback<mainPresenter, float, uint8_t> setpointCallback;
 };
 
 #endif // MAINPRESENTER_HPP

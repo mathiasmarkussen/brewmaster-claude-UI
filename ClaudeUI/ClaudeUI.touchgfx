@@ -203,7 +203,9 @@
               "Blue": 230
             },
             "Wildcard1": {
-              "TextId": "tempCh1"
+              "TextId": "tempCh1",
+              "UseBuffer": true,
+              "BufferSize": 10
             }
           },
           {
@@ -322,10 +324,14 @@
             },
             "AutoSize": true,
             "Wildcard1": {
-              "TextId": "ch1Status"
+              "TextId": "ch1Status",
+              "UseBuffer": true,
+              "BufferSize": 10
             },
             "Wildcard2": {
-              "TextId": "ch1outputPct"
+              "TextId": "ch1outputPct",
+              "UseBuffer": true,
+              "BufferSize": 10
             }
           },
           {

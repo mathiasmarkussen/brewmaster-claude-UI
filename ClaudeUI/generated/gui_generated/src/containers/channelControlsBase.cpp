@@ -75,7 +75,8 @@ channelControlsBase::channelControlsBase() :
     tempText.setPosition(90, 186, 219, 97);
     tempText.setColor(touchgfx::Color::getColorFromRGB(244, 239, 230));
     tempText.setLinespacing(0);
-    tempText.setWildcard(touchgfx::TypedText(T_TEMPCH1).getText());
+    Unicode::snprintf(tempTextBuffer, TEMPTEXT_SIZE, "%s", touchgfx::TypedText(T_TEMPCH1).getText());
+    tempText.setWildcard(tempTextBuffer);
     tempText.setTypedText(touchgfx::TypedText(T___SINGLEUSE_5USG));
     add(tempText);
 
@@ -120,8 +121,10 @@ channelControlsBase::channelControlsBase() :
     detailLine.setXY(130, 444);
     detailLine.setColor(touchgfx::Color::getColorFromRGB(179, 170, 154));
     detailLine.setLinespacing(0);
-    detailLine.setWildcard1(touchgfx::TypedText(T_CH1STATUS).getText());
-    detailLine.setWildcard2(touchgfx::TypedText(T_CH1OUTPUTPCT).getText());
+    touchgfx::Unicode::snprintf(detailLineBuffer1, DETAILLINEBUFFER1_SIZE, "%s", touchgfx::TypedText(T_CH1STATUS).getText());
+    detailLine.setWildcard1(detailLineBuffer1);
+    touchgfx::Unicode::snprintf(detailLineBuffer2, DETAILLINEBUFFER2_SIZE, "%s", touchgfx::TypedText(T_CH1OUTPUTPCT).getText());
+    detailLine.setWildcard2(detailLineBuffer2);
     detailLine.resizeToCurrentText();
     detailLine.setTypedText(touchgfx::TypedText(T___SINGLEUSE_DHVG));
     add(detailLine);

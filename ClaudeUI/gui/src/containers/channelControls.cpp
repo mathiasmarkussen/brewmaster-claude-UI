@@ -11,6 +11,10 @@ void channelControls::initialize()
 {
     channelControlsBase::initialize();
 
+    // Start on; setProbeConnected(false) from the presenter switches a probe-less channel off.
+    powerToggle.forceState(false);
+    applyPowerAppearance(false);
+
     // The knob reports the global touch position on press and while
     // sliding; knobDragged() converts it to a setpoint.
     knob.setDragCallback(touchgfx::Callback<channelControls, int16_t, int16_t>(this, &channelControls::knobDragged));
@@ -78,6 +82,8 @@ void channelControls::setSetpoint(float setpoint)
     const int16_t cy = 248;
     const float   R  = 132.0f;
     const uint8_t offset = knob.getWidth() / 2;
+
+    setpoint_ = setpoint;
 
     float theta = (-135.0f + 270.0f * (setpoint - 20.0f) / 80.0f) * PI / 180.0f;
 
@@ -175,6 +181,36 @@ void channelControls::knobDragged(int16_t globalX, int16_t globalY)
     // Map the angle onto the 20..100 setpoint range, snapped to 0.5 degree steps.
     const float setpoint = 20.0f + 80.0f * (theta + 135.0f) / 270.0f;
     setSetpoint(roundf(setpoint * 2.0f) / 2.0f);
+}
+
+void channelControls::tempStepDown()
+{
+    stepSetpoint(-0.1f);
+}
+
+void channelControls::tempStepUp()
+{
+    stepSetpoint(0.1f);
+}
+
+void channelControls::stepSetpoint(float delta)
+{
+    // Round to tenths so repeated float steps do not drift.
+    float setpoint = roundf((setpoint_ + delta) * 10.0f) / 10.0f;
+
+    if (setpoint < 20.0f)
+    {
+        setpoint = 20.0f;
+    }
+    else if (setpoint > 100.0f)
+    {
+        setpoint = 100.0f;
+    }
+
+    if (setpoint != setpoint_)
+    {
+        setSetpoint(setpoint);
+    }
 }
 
 void channelControls::togglePower()

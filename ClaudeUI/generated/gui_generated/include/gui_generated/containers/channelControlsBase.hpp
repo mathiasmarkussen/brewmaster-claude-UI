@@ -30,6 +30,14 @@ public:
     {
         // Override and implement this function in channelControls
     }
+    virtual void tempStepDown()
+    {
+        // Override and implement this function in channelControls
+    }
+    virtual void tempStepUp()
+    {
+        // Override and implement this function in channelControls
+    }
 
 protected:
     FrontendApplication& application() {

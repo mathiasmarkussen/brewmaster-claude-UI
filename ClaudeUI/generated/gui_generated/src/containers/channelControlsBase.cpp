@@ -57,6 +57,7 @@ channelControlsBase::channelControlsBase() :
     stepDownBtn.setLabelText(touchgfx::TypedText(T___SINGLEUSE_6TYY));
     stepDownBtn.setLabelColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
     stepDownBtn.setLabelColorPressed(touchgfx::Color::getColorFromRGB(255, 255, 255));
+    stepDownBtn.setAction(buttonCallback);
     add(stepDownBtn);
 
     stepUpBtn.setXY(206, 360);
@@ -64,6 +65,7 @@ channelControlsBase::channelControlsBase() :
     stepUpBtn.setLabelText(touchgfx::TypedText(T___SINGLEUSE_7JZX));
     stepUpBtn.setLabelColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
     stepUpBtn.setLabelColorPressed(touchgfx::Color::getColorFromRGB(255, 255, 255));
+    stepUpBtn.setAction(buttonCallback);
     add(stepUpBtn);
 
     statusText.setPosition(90, 170, 220, 14);
@@ -164,5 +166,19 @@ void channelControlsBase::buttonCallbackHandler(const touchgfx::AbstractButton& 
         //When powerToggle clicked call virtual function
         //Call togglePower
         togglePower();
+    }
+    if (&src == &stepDownBtn)
+    {
+        //tempStepDown
+        //When stepDownBtn clicked call virtual function
+        //Call tempStepDown
+        tempStepDown();
+    }
+    if (&src == &stepUpBtn)
+    {
+        //tempStepUp
+        //When stepUpBtn clicked call virtual function
+        //Call tempStepUp
+        tempStepUp();
     }
 }

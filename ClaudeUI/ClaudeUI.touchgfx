@@ -376,6 +376,28 @@
               "Type": "ActionCustom",
               "FunctionName": "togglePower"
             }
+          },
+          {
+            "InteractionName": "tempStepDown",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "stepDownBtn"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "tempStepDown"
+            }
+          },
+          {
+            "InteractionName": "tempStepUp",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "stepUpBtn"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "tempStepUp"
+            }
           }
         ]
       },

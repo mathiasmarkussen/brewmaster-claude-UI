@@ -1,0 +1,107 @@
+# TouchGFX API index
+
+Framework classes mentioned in the documentation: declaring header, then the pages that use the class most. Header paths are relative to `<TouchGFX path>/framework/include/`. The TouchGFX path is the `TouchGfxPath` setting in the project's `.touchgfx` file (relative to that file); in STM32CubeMX projects it is typically `Middlewares/ST/touchgfx`.
+
+- `AbstractButton` `touchgfx/widgets/AbstractButton.hpp`: development/ui-development/ui-components/buttons/flex-button.md
+- `AbstractDataGraph` `touchgfx/widgets/graph/AbstractDataGraph.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md, development/ui-development/ui-components/miscellaneous/static-graph.md
+- `AbstractPainter` `touchgfx/widgets/canvas/AbstractPainter.hpp`: miscellaneous/known-issues.md, miscellaneous/known-issues.md
+- `AnalogClock` `touchgfx/containers/clock/AnalogClock.hpp`: development/ui-development/ui-components/miscellaneous/analog-clock.md
+- `AnimatedImage` `touchgfx/widgets/AnimatedImage.hpp`: development/ui-development/ui-components/images/animated-image.md, development/ui-development/ui-components/images/delta-compressed-animation.md
+- `AnimationTextureMapper` `touchgfx/widgets/AnimationTextureMapper.hpp`: development/ui-development/ui-components/images/texture-mapper.md
+- `Bitmap` `touchgfx/Bitmap.hpp`: development/ui-development/touchgfx-engine-features/dynamic-bitmaps.md, development/ui-development/touchgfx-engine-features/image-compression.md, development/ui-development/touchgfx-engine-features/dynamic-bitmaps.md, development/ui-development/touchgfx-engine-features/caching-bitmaps.md
+- `Box` `touchgfx/widgets/Box.hpp`: development/ui-development/ui-components/shapes/box.md
+- `BoxProgress` `touchgfx/containers/progress_indicators/BoxProgress.hpp`: development/ui-development/ui-components/progress-indicators/box-progress.md
+- `BoxWithBorder` `touchgfx/widgets/BoxWithBorder.hpp`: development/ui-development/ui-components/shapes/box-with-border.md
+- `Button` `touchgfx/widgets/Button.hpp`: development/ui-development/ui-components/buttons/button.md, development/ui-development/touchgfx-engine-features/custom-widgets.md
+- `ButtonController` `platform/driver/button/ButtonController.hpp`: development/touchgfx-hal-development/touchgfx-architecture.md, development/scenarios/example-gpio.md
+- `ButtonWithIcon` `touchgfx/widgets/ButtonWithIcon.hpp`: development/ui-development/ui-components/buttons/button-with-icon.md
+- `ButtonWithLabel` `touchgfx/widgets/ButtonWithLabel.hpp`: development/ui-development/ui-components/buttons/button-with-label.md
+- `CacheableContainer` `touchgfx/containers/CacheableContainer.hpp`: development/ui-development/ui-components/containers/container.md
+- `Canvas` `touchgfx/widgets/canvas/Canvas.hpp`: development/ui-development/ui-components/shapes/circle.md, miscellaneous/known-issues.md, miscellaneous/known-issues.md
+- `Circle` `touchgfx/widgets/canvas/Circle.hpp`: development/ui-development/ui-components/shapes/circle.md, development/ui-development/touchgfx-engine-features/canvas-widgets.md
+- `CircleProgress` `touchgfx/containers/progress_indicators/CircleProgress.hpp`: development/ui-development/ui-components/progress-indicators/circle-progress.md
+- `ClickListener` `touchgfx/mixins/ClickListener.hpp`: development/ui-development/touchgfx-engine-features/mixins.md
+- `Container` `touchgfx/containers/Container.hpp`: development/ui-development/ui-components/containers/container.md, development/ui-development/scenarios/achieving-better-performance-with-cacheable-container.md, development/ui-development/touchgfx-engine-features/custom-containers.md
+- `CWRVectorRendererRGB565` `touchgfx/widgets/canvas/CWRVectorRenderer.hpp`: development/ui-development/touchgfx-engine-features/vector-fonts.md
+- `DeltaCompressedAnimation` `touchgfx/widgets/DeltaCompressedAnimation.hpp`: development/ui-development/ui-components/images/delta-compressed-animation.md, development/ui-development/ui-components/images/delta-compressed-animation.md
+- `DigitalClock` `touchgfx/containers/clock/DigitalClock.hpp`: development/ui-development/ui-components/miscellaneous/digital-clock.md
+- `Draggable` `touchgfx/mixins/Draggable.hpp`: development/ui-development/touchgfx-engine-features/mixins.md
+- `Drawable` `touchgfx/Drawable.hpp`: development/ui-development/touchgfx-engine-features/position-size.md, development/ui-development/touchgfx-engine-features/position-size.md, miscellaneous/known-issues.md
+- `DrawableList` `touchgfx/containers/scrollers/DrawableList.hpp`: development/ui-development/ui-components/containers/scroll-wheel.md
+- `DynamicDataGraph` `touchgfx/widgets/graph/AbstractDataGraph.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md
+- `EasingEquations` `touchgfx/EasingEquations.hpp`: development/ui-development/touchgfx-engine-features/mixins.md
+- `FadeAnimator` `touchgfx/mixins/FadeAnimator.hpp`: development/ui-development/touchgfx-engine-features/mixins.md
+- `FlashDataReader` `touchgfx/hal/FlashDataReader.hpp`: development/scenarios/using-serial-flash.md, development/scenarios/using-serial-flash.md, development/touchgfx-hal-development/generator-how-to/touchgfx-al-configuration/additional-features.md
+- `Font` `touchgfx/Font.hpp`: development/ui-development/touchgfx-engine-features/texts-and-fonts.md, development/ui-development/touchgfx-engine-features/texts-and-fonts.md
+- `FrameBufferAllocator` `touchgfx/hal/FrameBufferAllocator.hpp`: development/touchgfx-hal-development/scenarios/scenarios-fmc.md
+- `Gauge` `touchgfx/widgets/Gauge.hpp`: development/ui-development/ui-components/miscellaneous/gauge.md
+- `GlyphNode` `touchgfx/Font.hpp`: development/ui-development/touchgfx-engine-features/texts-and-fonts.md, development/ui-development/touchgfx-engine-features/texts-and-fonts.md
+- `GPIO` `touchgfx/hal/GPIO.hpp`: basic-concepts/performance.md, development/touchgfx-hal-development/scenarios/scenarios-measure-performance.md
+- `Graph` `touchgfx/widgets/graph/Graph.hpp`: development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphData` `touchgfx/widgets/graph/Graph.hpp`: development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphElementArea` `touchgfx/widgets/graph/GraphElements.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md, development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphElementBoxes` `touchgfx/widgets/graph/GraphElements.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md, development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphElementDiamonds` `touchgfx/widgets/graph/GraphElements.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md, development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphElementDots` `touchgfx/widgets/graph/GraphElements.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md, development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphElementGridBase` `touchgfx/widgets/graph/GraphElements.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md, development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphElementGridX` `touchgfx/widgets/graph/GraphElements.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md, development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphElementGridY` `touchgfx/widgets/graph/GraphElements.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md, development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphElementHistogram` `touchgfx/widgets/graph/GraphElements.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md, development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphElementLine` `touchgfx/widgets/graph/GraphElements.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md, development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphLabelsBase` `touchgfx/widgets/graph/GraphLabels.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md, development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphLabelsX` `touchgfx/widgets/graph/GraphLabels.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md, development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphLabelsY` `touchgfx/widgets/graph/GraphLabels.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md, development/ui-development/ui-components/miscellaneous/static-graph.md
+- `GraphScroll` `touchgfx/widgets/graph/GraphScroll.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md
+- `GraphScrollData` `touchgfx/widgets/graph/GraphScroll.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md
+- `GraphWrapAndClear` `touchgfx/widgets/graph/GraphWrapAndClear.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md
+- `GraphWrapAndClearData` `touchgfx/widgets/graph/GraphWrapAndClear.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md
+- `GraphWrapAndOverwrite` `touchgfx/widgets/graph/GraphWrapAndOverwrite.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md
+- `GraphWrapAndOverwriteData` `touchgfx/widgets/graph/GraphWrapAndOverwrite.hpp`: development/ui-development/ui-components/miscellaneous/dynamic-graph.md
+- `HAL` `touchgfx/hal/HAL.hpp`: miscellaneous/known-issues.md, development/touchgfx-hal-development/touchgfx-architecture.md, development/touchgfx-hal-development/generator-how-to/generating-code.md
+- `Image` `touchgfx/widgets/Image.hpp`: development/ui-development/ui-components/images/image.md
+- `ImageProgress` `touchgfx/containers/progress_indicators/ImageProgress.hpp`: development/ui-development/ui-components/progress-indicators/image-progress.md
+- `LCD` `touchgfx/lcd/LCD.hpp`: basic-concepts/graphics-engine.md, basic-concepts/graphics-engine.md, development/scenarios/scenarios-change-pixelformat-bpp.md
+- `LCD16bppSerialFlash` `platform/driver/lcd/LCD16bppSerialFlash.hpp`: development/scenarios/using-serial-flash.md
+- `LCD8bpp_ABGR2222` `platform/driver/lcd/LCD8bpp_ABGR2222.hpp`: development/touchgfx-hal-development/generator-how-to/touchgfx-al-configuration/additional-features.md
+- `LCD8bpp_ARGB2222` `platform/driver/lcd/LCD8bpp_ARGB2222.hpp`: development/touchgfx-hal-development/generator-how-to/touchgfx-al-configuration/additional-features.md
+- `LCD8bpp_BGRA2222` `platform/driver/lcd/LCD8bpp_BGRA2222.hpp`: development/touchgfx-hal-development/generator-how-to/touchgfx-al-configuration/additional-features.md
+- `LCD8bpp_RGBA2222` `platform/driver/lcd/LCD8bpp_RGBA2222.hpp`: development/touchgfx-hal-development/generator-how-to/touchgfx-al-configuration/additional-features.md
+- `Line` `touchgfx/widgets/canvas/Line.hpp`: development/ui-development/ui-components/shapes/line.md
+- `LineProgress` `touchgfx/containers/progress_indicators/LineProgress.hpp`: development/ui-development/ui-components/progress-indicators/line-progress.md
+- `ListLayout` `touchgfx/containers/ListLayout.hpp`: development/ui-development/ui-components/containers/list-layout.md
+- `ModalWindow` `touchgfx/containers/ModalWindow.hpp`: development/ui-development/ui-components/containers/modal-window.md
+- `MoveAnimator` `touchgfx/mixins/MoveAnimator.hpp`: development/ui-development/touchgfx-engine-features/mixins.md
+- `OSWrappers` `touchgfx/hal/OSWrappers.hpp`: development/touchgfx-hal-development/touchgfx-architecture.md, development/touchgfx-hal-development/generator-how-to/touchgfx-al-configuration/driver.md, miscellaneous/known-issues.md, development/touchgfx-hal-development/scenarios/scenarios-fmc.md
+- `PainterRGB565` `touchgfx/widgets/canvas/PainterRGB565.hpp`: development/ui-development/touchgfx-engine-features/canvas-widgets.md
+- `PainterRGB565Bitmap` `touchgfx/widgets/canvas/PainterRGB565Bitmap.hpp`: development/ui-development/touchgfx-engine-features/canvas-widgets.md
+- `PartialFrameBufferManager` `touchgfx/hal/PartialFrameBufferManager.hpp`: development/touchgfx-hal-development/scenarios/scenarios-fmc.md
+- `Presenter` `mvp/Presenter.hpp`: development/ui-development/touchgfx-engine-features/backend-communication.md
+- `QRCode` `touchgfx/widgets/QRCode.hpp`: development/ui-development/ui-components/images/qr-code.md
+- `RadioButton` `touchgfx/widgets/RadioButton.hpp`: development/ui-development/ui-components/buttons/radio-button.md
+- `RepeatButton` `touchgfx/widgets/RepeatButton.hpp`: development/ui-development/ui-components/buttons/repeat-button.md
+- `ScalableImage` `touchgfx/widgets/ScalableImage.hpp`: development/ui-development/ui-components/images/scalable-image.md
+- `Screen` `touchgfx/Screen.hpp`: development/ui-development/touchgfx-engine-features/canvas-widgets.md, miscellaneous/known-issues.md
+- `ScrollableContainer` `touchgfx/containers/ScrollableContainer.hpp`: development/ui-development/ui-components/containers/scrollable-container.md
+- `ScrollList` `touchgfx/containers/scrollers/ScrollList.hpp`: development/ui-development/ui-components/containers/scroll-list.md
+- `ScrollWheel` `touchgfx/containers/scrollers/ScrollWheel.hpp`: development/ui-development/ui-components/containers/scroll-wheel.md
+- `Shape` `touchgfx/widgets/canvas/Shape.hpp`: development/ui-development/ui-components/shapes/shape.md
+- `SlideMenu` `touchgfx/containers/SlideMenu.hpp`: development/ui-development/ui-components/containers/slide-menu.md
+- `Slider` `touchgfx/containers/Slider.hpp`: development/ui-development/ui-components/miscellaneous/slider.md
+- `StaticDataGraph` `touchgfx/widgets/graph/AbstractDataGraph.hpp`: development/ui-development/ui-components/miscellaneous/static-graph.md
+- `SVGImage` `touchgfx/widgets/SVGImage.hpp`: development/ui-development/ui-components/images/svg-image.md
+- `SwipeContainer` `touchgfx/containers/SwipeContainer.hpp`: development/ui-development/ui-components/containers/swipe-container.md
+- `TextArea` `touchgfx/widgets/TextArea.hpp`: development/ui-development/ui-components/miscellaneous/text-area.md, basic-concepts/performance.md, development/ui-development/touchgfx-engine-features/texts-and-fonts.md
+- `TextProgress` `touchgfx/containers/progress_indicators/TextProgress.hpp`: development/ui-development/ui-components/progress-indicators/text-progress.md
+- `Texts` `touchgfx/Texts.hpp`: development/ui-development/touchgfx-engine-features/texts-and-fonts.md
+- `TextureMapper` `touchgfx/widgets/TextureMapper.hpp`: development/ui-development/ui-components/images/texture-mapper.md
+- `TiledImage` `touchgfx/widgets/TiledImage.hpp`: development/ui-development/ui-components/images/tiled-image.md
+- `ToggleButton` `touchgfx/widgets/ToggleButton.hpp`: development/ui-development/ui-components/buttons/toggle-button.md
+- `TouchController` `platform/driver/touch/TouchController.hpp`: development/touchgfx-hal-development/touchgfx-architecture.md
+- `TypedText` `touchgfx/TypedText.hpp`: development/ui-development/touchgfx-engine-features/texts-and-fonts.md
+- `Unicode` `touchgfx/Unicode.hpp`: development/ui-development/ui-components/miscellaneous/text-area.md, development/ui-development/ui-components/miscellaneous/text-area.md, development/ui-development/touchgfx-engine-features/texts-and-fonts.md
+- `VectorFontRenderer` `touchgfx/hal/VectorFontRenderer.hpp`: development/ui-development/touchgfx-engine-features/vector-fonts.md
+- `VectorRenderer` `touchgfx/hal/VectorRenderer.hpp`: miscellaneous/known-issues.md, development/ui-development/touchgfx-engine-features/vector-fonts.md, miscellaneous/known-issues.md
+- `VideoDataReader` `touchgfx/hal/VideoController.hpp`: development/touchgfx-hal-development/scenarios/scenarios-video-decoding.md
+- `VideoWidget` `touchgfx/widgets/VideoWidget.hpp`: development/ui-development/ui-components/miscellaneous/video.md
+- `View` `mvp/View.hpp`: development/ui-development/touchgfx-engine-features/caching-bitmaps.md
+- `Widget` `touchgfx/widgets/Widget.hpp`: development/ui-development/touchgfx-engine-features/custom-widgets.md

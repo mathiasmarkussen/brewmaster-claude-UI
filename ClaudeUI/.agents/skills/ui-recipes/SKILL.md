@@ -1,0 +1,25 @@
+---
+name: ui-recipes
+description: Worked TouchGFX recipes with .touchgfx JSON, texts.xml, user code and simulator checks for screens and navigation, buttons, toggles and sliders, reusable custom containers, scrolling lists, carousels and custom touch, charts, animations and transitions, SVG and canvas widgets, localization and right-to-left, and turning a design into assets (colors, image formats, fonts, shadows). Use when building any of these, or when unsure how to model a UI feature in the .touchgfx file and user code.
+---
+
+# UI recipes
+
+Each recipe is a set of fragments for a complete, working scenario. Merge them into the existing project; do not replace the `.touchgfx` file, `texts.xml` or user code wholesale. Adapt names, coordinates, colors and texts to the project's resolution and style.
+
+Find a recipe by its keywords, then read only that file. For placing and vertically centering text labels, see "Placing text" in the `edit-touchgfx-file` skill.
+
+The recipes build on one example application, so most of each file is example-specific. Do not read a recipe whole. Read its top, up to the first `##` heading: what it builds, a contents line, what it covers and gotchas where there are any. Then list its headings with line numbers, for example `grep -n "^##" recipes/list.md`, then read only the sections you need with a line range. Most recipes have their sections in the same order: texts, `.touchgfx` JSON, model, user code, and "Check it" with simulator commands.
+
+| Recipe | Keywords |
+| --- | --- |
+| [recipes/basic-app.md](recipes/basic-app.md) | screens, navigation, back button, FlexButton, label centering, text next to an icon (vertical alignment), plus/minus, setpoint, wildcard text, settings, selection state, show/hide, Model, Presenter, ModelListener, simulated data |
+| [recipes/widgets.md](recipes/widgets.md) | ActionSetText, set text from a button without code, ToggleButtonTrigger, toggle FlexButton, getPressed, IconButtonStyle, icon button, ToggleButton, getState, switch, Slider, TriggerSliderValueChanged, slider geometry, IndicatorMin/IndicatorMax, built-in theme images, `__generated` images, wildcard initial value, percent sign in wildcard |
+| [recipes/custom-touch.md](recipes/custom-touch.md) | carousel, ScrollWheel, horizontal ScrollWheel, picker, snapping, setAnimateToCallback, item template, when to use ScrollWheel, ScrollList or SwipeContainer, custom touch handling, drag in two directions, joystick, pad, knob, handleClickEvent, handleDragEvent, setTouchable, local event coordinates, spring back, registerTimerWidget, custom trigger from user code, clipped reveal, clip, slide in, wipe, ActionMove inside a Container |
+| [recipes/charts.md](recipes/charts.md) | chart, graph, DynamicGraph, StaticGraph, multi-series, several lines, shared axes, grid, axis labels, label interval, XAxisScale, MapDataPointIndexToCustomValue, x-axis time labels, legend toggles, show/hide series, empty state, addDataPoint, setGraphRangeY, screen custom action called by several buttons |
+| [recipes/list.md](recipes/list.md) | list, ScrollList, rows, scrolling, custom container, item template, update item callback, item selection, window size, snapping, drag test, log/history screen |
+| [recipes/components.md](recipes/components.md) | reusable component, custom container, CustomContainerInstance, cards, repeated widgets, custom trigger, custom trigger with value, emit index, HasValue, ValueType, emitCallback, ActionEmit, TriggerCustom, custom action with value, container custom action with value, CustomActions, TriggerWhen, ActionExecuteCode, setSelected, ActionCustom2, FlexButton from code, button styles, setIconBitmaps, setTextPosition, ListLayout, ScrollableContainer, pressed state, selection marker, app structure |
+| [recipes/animation.md](recipes/animation.md) | animation, screen transition, slide, animation storage, fade, move, FadeAnimator, MoveAnimator, easing, delay, chained interaction, custom action, toast, pulse, animation ended callback, mid-animation frame, timer, tick, handleTickEvent, registerTimerWidget, unregisterTimerWidget, MAX_TIMER_WIDGETS, TriggerOnEveryTick, counting value, C++ animation |
+| [recipes/vector-graphics.md](recipes/vector-graphics.md) | SVG, SvgImage, vector graphics, scalable icon, rotate/scale image, canvas widget, Circle, arc, gauge, progress ring, Canvas Widget Renderer, CWR, canvas buffer, CanvasBufferSize, memory report, Vector Rendering |
+| [recipes/localization.md](recipes/localization.md) | languages, translation, language selector, switching language at run time, Arabic, right-to-left, RTL, mirroring, Arabic font, decimal separator, Arabic-Indic digits, number formatting |
+| [recipes/design-assets.md](recipes/design-assets.md) | design handoff, design tokens, RGB565 color match, color snapping, image format, opaque vs transparent, ARGB8888, L8 palette, compression, dithering, alpha dither, application.config, per-image settings, custom font, variable font, font weight, Bpp, wildcard characters, vector font, OpenType features, tabular digits, shadow, rounded corners, gradient, 9-slice, card with shadow |

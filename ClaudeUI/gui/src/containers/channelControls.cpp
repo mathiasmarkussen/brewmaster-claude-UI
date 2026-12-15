@@ -172,8 +172,9 @@ void channelControls::knobDragged(int16_t globalX, int16_t globalY)
         theta = 135.0f;
     }
 
-    // Map the angle onto the 20..100 setpoint range.
-    setSetpoint(20.0f + 80.0f * (theta + 135.0f) / 270.0f);
+    // Map the angle onto the 20..100 setpoint range, snapped to 0.5 degree steps.
+    const float setpoint = 20.0f + 80.0f * (theta + 135.0f) / 270.0f;
+    setSetpoint(roundf(setpoint * 2.0f) / 2.0f);
 }
 
 void channelControls::togglePower()

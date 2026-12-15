@@ -109,8 +109,12 @@ void channelControls::setCurrentTemp(float temp)
         tempCircle.setValue(20); // range minimum (see setRange in the Designer)
         Unicode::strncpy(tempTextBuffer, "--.-", TEMPTEXT_SIZE);
         tempText.invalidate();
-        // power toggle is off
-        powerToggle.forceState(true);
+        if (!powerToggle.getState())
+        {
+            powerToggle.forceState(true);
+            applyPowerAppearance(true);
+            invalidate();
+        }
         return;
     }
 
@@ -127,6 +131,14 @@ void channelControls::setProbeConnected(bool connected)
         return;
     }
     probeConnected_ = connected;
+    powerToggle.setTouchable(connected);
+
+    if (!connected)
+    {
+        powerToggle.forceState(true);
+        applyPowerAppearance(true);
+        invalidate();
+    }
 
     // Re-render immediately with the last known temperature so the change
     // is visible without waiting for the next ~1 Hz model tick.
@@ -166,17 +178,17 @@ void channelControls::knobDragged(int16_t globalX, int16_t globalY)
 
 void channelControls::togglePower()
 {
+    if (!probeConnected_)
+    {
+        powerToggle.forceState(true);
+        applyPowerAppearance(true);
+        invalidate();
+        return;
+    }
+
     // ToggleButton swaps its bitmaps on release, before this callback runs,
     // so getState() == true means the OFF pill is now showing.
     const bool off = powerToggle.getState();
-
-    if (!off && !probeConnected_)
-    {
-        // No probe connected: refuse to switch on and revert the toggle,
-        // so the OFF pill is shown again.
-        powerToggle.forceState(true);
-        return;
-    }
 
     if (off)
     {

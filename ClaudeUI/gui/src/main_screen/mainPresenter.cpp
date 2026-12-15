@@ -32,6 +32,9 @@ void mainPresenter::activate()
     setpointCallback = Callback<mainPresenter, float, uint8_t>(this, &mainPresenter::onSetpointChanged);
     view.getChannel1Controls().setSetpointCallback(&setpointCallback);
     view.getChannel2Controls().setSetpointCallback(&setpointCallback);
+
+    view.getChannel1Controls().setProbeConnected(channel(1).probeConnected);
+    view.getChannel2Controls().setProbeConnected(channel(2).probeConnected);
 }
 
 void mainPresenter::deactivate()

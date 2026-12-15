@@ -55,7 +55,7 @@ protected:
     uint8_t channel_ = 1;          // 1 = amber, 2 = green (see setColors)
     int savedOutputValue = 42;     // output % before switching off (Designer initial value)
     touchgfx::GenericCallback<float, uint8_t>* setpointCallback_ = 0;
-    bool probeConnected_ = true;   // probe state, pushed from the model each tick
+    bool probeConnected_ = true;   // probe state, pushed from the model on activate and each tick
     float lastTemp_ = 20.0f;       // last model temperature, kept so the display can re-render on probe change
 };
 
